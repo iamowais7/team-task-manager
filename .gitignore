@@ -3,7 +3,7 @@ backend/node_modules/
 frontend/node_modules/
 
 # Build output
-frontend/dist/
+# frontend/dist/ committed for Vercel serverless bundling via includeFiles
 
 # Environment files
 backend/.env
