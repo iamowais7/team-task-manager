@@ -10,6 +10,12 @@ const dashboardRoutes = require('./routes/dashboard');
 
 const app = express();
 
+// Strip Vercel's /_/backend route prefix if present
+app.use((req, res, next) => {
+  req.url = req.url.replace(/^\/_\/backend/, '') || '/';
+  next();
+});
+
 app.use(cors({ origin: true, credentials: true }));
 app.use(express.json());
 

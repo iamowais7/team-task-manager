@@ -4,6 +4,7 @@
   "main": "src/index.js",
   "scripts": {
     "start": "npx prisma migrate deploy && node src/index.js",
+    "postinstall": "npx prisma generate",
     "dev": "nodemon src/index.js",
     "db:migrate": "prisma migrate dev",
     "db:push": "prisma db push",
